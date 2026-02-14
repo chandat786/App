@@ -1,0 +1,26 @@
+{
+  "name": "Unani Medical College & Hospital",
+  "short_name": "Unani Hospital",
+  "description": "Appointment Booking System for Unani Medical College & Hospital",
+  "start_url": "/unani-appointment-system.html",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#1a5632",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "medical"],
+  "screenshots": []
+}
